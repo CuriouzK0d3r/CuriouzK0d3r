@@ -7,30 +7,22 @@ I work mostly on backend and distributed systems, and I enjoy building the inter
 ## Projects and writing
 
 <p align="center">
-  <a href="https://github.com/CuriouzK0d3r/myvytals">
-    <picture>
+  <a href="https://github.com/CuriouzK0d3r/myvytals"><picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/myvytals-dark.svg">
       <img src="assets/myvytals-light.svg" width="400" alt="MyVytals: a private, offline health tracker for medications, blood sugar, blood pressure and weight. Built with Flutter and SQLite.">
-    </picture>
-  </a>
-  <a href="https://github.com/CuriouzK0d3r/shellux">
-    <picture>
+    </picture></a>
+  <a href="https://github.com/CuriouzK0d3r/shellux"><picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/shellux-dark.svg">
       <img src="assets/shellux-light.svg" width="400" alt="Shellux: a scripting language designed to replace Bash, with real error handling and optional types. Built with Rust.">
-    </picture>
-  </a>
-  <a href="https://github.com/CuriouzK0d3r/vscode-greek">
-    <picture>
+    </picture></a>
+  <a href="https://github.com/CuriouzK0d3r/vscode-greek"><picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/vscode-greek-dark.svg">
       <img src="assets/vscode-greek-light.svg" width="400" alt="vscode-greek: a Greek language pack for the Visual Studio Code interface.">
-    </picture>
-  </a>
-  <a href="https://webcompiled.hashnode.dev/">
-    <picture>
+    </picture></a>
+  <a href="https://webcompiled.hashnode.dev/"><picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/blog-dark.svg">
       <img src="assets/blog-light.svg" width="400" alt="Web Compiled: my blog about programming, deep learning and life in the terminal.">
-    </picture>
-  </a>
+    </picture></a>
 </p>
 
 From the blog:
